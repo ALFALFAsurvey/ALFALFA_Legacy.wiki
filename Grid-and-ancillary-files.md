@@ -13,6 +13,8 @@ The ALFALFA grids are split into four spectral ranges. These spectral ranges ove
 
 The channels are spaced 24.4 kHz apart, which corresponds to 5.1 km/s at 1420.4058 MHz. The data are Hanning smoothed, so the effective spectral resolution is 10 km/s. 
 
+ Note that the data at velocities from -100 km/s to 100 km/s contain the emission from the Milky Way, which is not reliably traced by ALFALFA (see [Haynes et al. 2018](https://ui.adsabs.harvard.edu/abs/2018ApJ...861...49H/abstract) for details). **The data from -100 km/s to 100 km/s should not be used for science.**
+
 ### Spatial information
 The ALFALFA grids have a spatial extent of 2.4&deg;x2.4&deg;. The grids are spaced regulary, with grid centers separated by 8 minutes in right acsension and 2&deg; in declination. The pixel size is 1', and the grid shape is 144x144 pixels. The grids overlap spatially so that (unresolved) sources always fall fully within a single grid spatially.
 
