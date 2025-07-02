@@ -10,20 +10,26 @@ Basic instructions are available  [here](https://github.com/jonesmg/ALFALFA_Lega
 
 2. Click on the button that says, "View Images" under the blue bar. **You must not skip this step.**
 ![Select "View Images" in NRAO archive](https://github.com/jonesmg/ALFALFA_Legacy/blob/docs/docs/images/nrao_view_images.jpg)
+<br />
 
 3. In the search bar type "A2010" or "ALFALFA" and press Enter. Alternatively, if you already know which grid you want, you can type its root name e.g. "0004+13", or "1052+23".
 ![Search A2010 in NRAO archive](https://github.com/jonesmg/ALFALFA_Legacy/blob/docs/docs/images/nrao_a2010_search.jpg)
+<br />
 
 4. On the search result row corresponding to the grid that you want, click the little clipboard icon on the far left. It will change to a green check mark, indicating that it has been added to your download stack, ready to be downloaded.
 ![Select for download](https://github.com/jonesmg/ALFALFA_Legacy/blob/docs/docs/images/nrao_select_download.jpg)
+<br />
 
 5. Click the blue "Download" button in the bar just above the search results.
 ![NRAO download button](https://github.com/jonesmg/ALFALFA_Legacy/blob/docs/docs/images/nrao_download.jpg)
+<br />
 
 6. If you want all the cubes, weight maps, and continuum files for a particular grid ID, check the box that says, "Include ancillary files" when it pops up. It is usally a good idea to select to receive the data as a single tar file.
 ![Select ancillary files](https://github.com/jonesmg/ALFALFA_Legacy/blob/docs/docs/images/nrao_ancillary.jpg)
+<br />
 
 7. You will receive an email from `do-not-reply@nrao.edu` letting you know your request has been submitted. After a while, you will receive another email and another email when the data is ready to be downloaded. The email will contain both a link to a webpage where you can download the data, or a `wget` command that you can copy into a terminal.
+<br />
 
 ## Remote viewing in CARTA
 The NRAO archive also offers the option to load an image data product into a CARTA server remotely. In order to do this, follow steps 1-4 above, and then undertake the following steps:
