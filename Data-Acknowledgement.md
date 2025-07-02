@@ -1,7 +1,7 @@
 ## MODIFIED FROM HAYNES+18:
 
 ALFALFA observations were obtained with the Arecibo
-Observatory. At the time the data were taken, The Arecibo Observatory [UPDATE THIS? XXXX]. [THIS IS OLD. **Update this to reflect stewardship at time of collapse?** has been operated by
+Observatory. At the time the data were taken, The Arecibo Observatory [UPDATE THIS? XXXX]. [THIS IS OLD. *Update this to reflect stewardship at time of collapse?* has been operated by
 SRI International under a cooperative agreement with the
 National Science Foundation (AST-1100968) and in alliance
 with Ana G. Mèndez-Universidad Metropolitana and the
