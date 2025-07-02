@@ -13,19 +13,76 @@ The ALFALFA grids are split into four spectral ranges. These spectral ranges ove
 
 Information about the cubes.
 Grids are delivered as fits files with the following parameters. 
+
 For example usage, including reading in files, creating WCS, and creating basic moment maps, see this example notebook.
 
 ### Detailed grid header
+Grids contain four axes:
+- two spatial axes of 144 pixels. 
+- a frequency axis in heliocentric frequency units (the grid is defined in frequency -- the spacing is uniform in frequency)
+- a polarization axis, with data in two polarizations. For most applications users should average the two polarizations together.
+
+<pre>
+SIMPLE  =                    T / conforms to FITS standard                      
+BITPIX  =                  -32 / array data type                                
+NAXIS   =                    4 / number of array dimensions                     
+NAXIS1  =                  144                                                  
+NAXIS2  =                  144                                                  
+NAXIS3  =                 1024                                                  
+NAXIS4  =                    2 
+</pre>
+
+The ALFALFA beam is approximately 3.5 arcminutes, and is described in detail in section 3 of [Giovanelli et al. 2005](https://ui.adsabs.harvard.edu/abs/2005AJ....130.2598G/abstract).
+<pre>                                                 
+BMAJ    =  0.06333333333333332 / Major axis ALFALFA beam degrees                
+BMIN    =                0.055 / Minor axis ALFALFA beam degrees 
+</pre>
+
+All observations were conducted over 7 years by members of the ALFALFA survey team. Grids are named by their center position in HHMM+DD. Flux is in mJy/beam.
+<pre>              
+OBSERVER= 'ALFALFA Survey Team' / Observers                                     
+OBJECT  = '1044+13 '           / ALFALFA data cube and grid center              
+TELESCOP= 'Arecibo '           / Telescope                                      
+INSTRUME= 'ALFA    '           / Receiver instrument                            
+BUNIT   = 'mJY/BEAM'           / Units of flux  
+</pre>
+
+Header contains WCS information. However, note that the projection across the grids may not be fully consistent - there may be minor offsets.
+Also note that ALFALFA pixels were measured from the “center” of the pixel rather than the corners, which may result in 0.5 pixel offsets in some use cases.
+<pre>                            
+EPOCH   =               2000.0 / Epoch of RA DEC                                
+VELREF  =                    2 / HELIO                                          
+RESTFREQ=         1420405751.0 / Rest frequency                                 
+CTYPE1  = 'RA---CAR'           / X-axis type                                    
+CRVAL1  =    162.2315687471258 / Reference pixel value RA Degrees               
+CDELT1  = -0.01674359374301118 / RA Degrees/pixel                               
+CRPIX1  =                  0.0 / Reference pixel                                
+CROTA1  =                  0.0                                                  
+CTYPE2  = 'DEC--CAR'           / Y-axis type                                    
+CRVAL2  =                 11.8 / Reference pixel value Dec Degrees              
+CDELT2  =  0.01666666666666667 / Dec Degrees/pixel                              
+CRPIX2  =                  0.0 / Reference pixel                                
+CROTA2  =                  0.0                                                  
+CTYPE3  = 'FREQ-HEL'           / Z-axis type                                    
+CRVAL3  =     1404.97068847848 / Reference pixel value frequency (MHz)          
+CDELT3  =  0.02441406317211658 / Channel width (MHz)                            
+CRPIX3  =                  0.0 / Reference pixel                                
+CROTA3  =                  0.0                                                  
+CTYPE4  = 'STOKES  '           / Pol-axis type                                  
+CRVAL4  =                  1.0                                                  
+CDELT4  =                  1.0                                                  
+CRPIX4  =                  1.0                                                  
+CROTA4  =                  0.0                                                  
+EQUINOX =               2000.0 / Equinox of coordinates                         
+ORIGIN  = 'Cornell University' / File creation location                         
+SURVEY  = 'ALFALFA '           / Survey Name       
+</pre>
 
 
 ## Weights maps
 
-The weights maps are normalized to 1, but are not normalize across cubes. They should be thought of as a rough estimate of the probability that the data is bad. 
+The weights maps should be thought of as rough estimates of the probability that the data is bad. They are not normalize across cubes.
 
 ## Continuum Files:
-Continuum files measure the continuum emission at 21cm, and provide a way to normalize. 
+Continuum files measure the continuum emission at 21cm, and provide a way to measure and normalize, e.g., flux cubes across scales.
 
-
-a2010 arecibo page
-a2010 on caborojo
-egg
