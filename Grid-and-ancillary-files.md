@@ -41,7 +41,7 @@ NAXIS3  =                 1024
 NAXIS4  =                    2 
 </pre>
 
-The ALFALFA beam is approximately 3.5 arcminutes, and is described in detail in section 3 of [Giovanelli et al. 2005](https://ui.adsabs.harvard.edu/abs/2005AJ....130.2598G/abstract).
+The ALFALFA beam full-width at half maximum (FWHM) is approximately 3.5 arcminutes, and is described in detail in section 3 of [Giovanelli et al. 2005](https://ui.adsabs.harvard.edu/abs/2005AJ....130.2598G/abstract).
 <pre>                                                 
 BMAJ    =  0.06333333333333332 / Major axis ALFALFA beam degrees                
 BMIN    =                0.055 / Minor axis ALFALFA beam degrees 
