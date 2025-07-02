@@ -1,6 +1,6 @@
 # ALFALFA Grid access
 The ALFALFA data are now available on the [NRAO archive](https://data.nrao.edu/portal/#/).
-Basic instructions are available  [here](https://github.com/jonesmg/ALFALFA_Legacy/blob/main/docs/grid_access.md). Here we document these instructions with images demonstrating the steps, in addition to how to view the grids via [CARTA](https://carta.readthedocs.io/en/latest/)
+Basic instructions are available  [here](https://github.com/jonesmg/ALFALFA_Legacy/blob/main/docs/grid_access.md). Here we document these instructions with images demonstrating the steps, in addition to how to view the grids via [CARTA](https://carta.readthedocs.io/en/latest/).
 
 ## Find and download grids
 
