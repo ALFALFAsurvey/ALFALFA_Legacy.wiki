@@ -1,11 +1,11 @@
 ## MODIFIED FROM HAYNES+18:
 
 ALFALFA observations were obtained with the Arecibo
-Observatory. At the time the data were taken, The Arecibo Observatory [UPDATE THIS? XXXX]. [THIS IS OLD. *Update this to reflect stewardship at time of collapse?* has been operated by
-SRI International under a cooperative agreement with the
-National Science Foundation (AST-1100968) and in alliance
-with Ana G. Mèndez-Universidad Metropolitana and the
-Universities Space Research Association]. The survey team thanks the staff
+Observatory. At the time the data were taken, The Arecibo Observatory [_UPDATE THIS? XXXX_]. [___THIS IS OLD. *Update this to reflect stewardship at time of collapse?* has been operated by___
+___SRI International under a cooperative agreement with the___
+___National Science Foundation (AST-1100968) and in alliance___
+___with Ana G. Mèndez-Universidad Metropolitana and the___
+___Universities Space Research Association___]. The survey team thanks the staff
 of the Arecibo Observatory, especially Phil Perillat, Ganesh
 Rajagopalan, Arun Venkataraman, Hector Hérnandez, and the
 telescope operations group for their outstanding support of the
