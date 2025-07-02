@@ -1,7 +1,7 @@
 ## MODIFIED FROM HAYNES+18:
 
 ALFALFA observations were obtained with the Arecibo
-Observatory. At the time the data were taken, The Arecibo Observatory [_UPDATE THIS? XXXX_]. [___THIS IS OLD. *Update this to reflect stewardship at time of collapse?* has been operated by___
+Observatory. At the time the data were taken, The Arecibo Observatory [__UPDATE THIS? XXXX__]. [___THIS IS OLD. *Update this to reflect stewardship at time of collapse?* has been operated by___
 ___SRI International under a cooperative agreement with the___
 ___National Science Foundation (AST-1100968) and in alliance___
 ___with Ana G. Mèndez-Universidad Metropolitana and the___
@@ -13,7 +13,7 @@ ALFALFA survey program.
 
 These data are the work of the entire ALFALFA
 collaboration who have contributed to the many aspects of the
-survey over the years. [DO WE WANT THIS?] The ALFALFA team at Cornell has been supported by NSF grants AST-0607007, AST-1107390, and
+survey over the years. __[DO WE WANT AST NUMBERS?]__ The ALFALFA team at Cornell has been supported by NSF grants AST-0607007, AST-1107390, and
 AST-1714828 and grants from the Brinson Foundation.
 Participation of the Undergraduate ALFALFA Team has been
 made possible by NSF grants AST-0724918, AST-0725267,
