@@ -12,7 +12,7 @@ Basic instructions are available  [here](https://github.com/jonesmg/ALFALFA_Lega
 ![Select "View Images" in NRAO archive](https://github.com/jonesmg/ALFALFA_Legacy/blob/docs/docs/images/nrao_view_images.jpg)
 <br />
 
-3. In the search bar type "A2010" and press Enter. Alternatively, if you already know which grid you want, you can type its root name e.g. "0004+13", or "1052+23".
+3. In the search bar type "ALFALFA_" and press Enter (other search terms, such as "A2010" and "ALFALFA", will also work, but the observation list returned isn't unique to ALFALFA). Alternatively, if you already know which grid you want, you can type its root name e.g. "0004+13", or "1052+23".
 ![Search A2010 in NRAO archive](https://github.com/jonesmg/ALFALFA_Legacy/blob/docs/docs/images/nrao_a2010_search.jpg)
 <br />
 
