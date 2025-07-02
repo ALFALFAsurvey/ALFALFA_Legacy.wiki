@@ -1,4 +1,4 @@
-This page includes important information on the ALFALFA grids and the accompanying ancillary files; the authorative source is [Haynes et al. 2018](https://ui.adsabs.harvard.edu/abs/2018ApJ...861...49H/abstract). For directions on accessing the grids via the NRAO archive, go [here](https://github.com/jonesmg/ALFALFA_Legacy/wiki/Grid-access-via-NRAO-archive). The definitive 
+This page includes important information on the ALFALFA grids and the accompanying ancillary files; the authorative source is [Haynes et al. 2018](https://ui.adsabs.harvard.edu/abs/2018ApJ...861...49H/abstract). For directions on accessing the grids via the NRAO archive, go [here](https://github.com/jonesmg/ALFALFA_Legacy/wiki/Grid-access-via-NRAO-archive).
 
 
 ## Grids
@@ -11,10 +11,17 @@ The ALFALFA grids are split into four spectral ranges. These spectral ranges ove
 | d      |  12,100 to 17,912    |
 
 
-Information about the cubes.
-Grids are delivered as fits files with the following parameters. 
+The channels are spaced 24.4 kHz apart, which corresponds to 5.1 km/s at 1420.4058 MHz. The data are Hanning smoothed, so the effective spectral resolution is 10 km/s. 
 
-For example usage, including reading in files, creating WCS, and creating basic moment maps, see this example notebook.
+### Spatial information
+The ALFALFA grids have a spatial extent of 2.4&deg;x2.4&deg;. The grids are spaced regulary, with grid centers separated by 8 minutes in right acsension and 2&deg; in declination. The pixel size is 1', and the grid shape is 144x144 pixels. The grids overlap spatially so that (unresolved) sources always fall fully within a single grid spatially.
+
+### Stokes information
+The grids have two Stokes axes: these are the LL and RR polarizations. The two Stokes parameters can be averaged together to produce Stokes I. Note that which axis is LL and which RR is unclear but that as HI emission is unpolarized, averaging to Stokes I is the appropriate approach to take. The two separate polarizations are included because RFI can be strongly polarized, or a single polarization can be flagged. Thus examining the two polarizations can be used to help verify the validity of a detection.
+
+### Useful tools for grids
+Notebooks for working with the grids can be found in the [notebooks](https://github.com/jonesmg/ALFALFA_Legacy/tree/docs/notebooks) folder of this repository. Briefly, these are:
+- [example_DECaLS_overlay.ipynb](https://github.com/jonesmg/ALFALFA_Legacy/blob/docs/notebooks/example_DECaLS_overlay.ipynb): How to create a total intensity HI map and overlay on a DECaLS optical image
 
 ### Detailed grid header
 Grids contain four axes:
