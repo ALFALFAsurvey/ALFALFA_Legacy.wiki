@@ -9,3 +9,5 @@ References:
 [Troischt, P., Koopmann, R. A., et al. 2016,](https://www.cur.org/wp-content/uploads/2023/09/Summer_16_troischt_et_al.pdf) 'The Undergraduate ALFALFA Team: A Collaborative Model for Undergraduate Research in Major Long-term Astronomy Projects', Council on Undergraduate Research Quarterly, Summer 2016
 
 [Odekon, M. C., Koopmann, R. A., O'Donoghue, A., Haynes, M. P. 2015,](https://subscribe.mercury-messenger.org/archive#&gid=4088&pid=1) 'Harvesting ALFALFA', Mercury, Vol 44, No 3., 31
+
+[Link to ADS Public Library of Undergraduate Team Publications]( https://ui.adsabs.harvard.edu/public-libraries/D20SAwwGTyOqaz7096mgHw)
