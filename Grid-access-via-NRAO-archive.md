@@ -28,7 +28,7 @@ Basic instructions are available  [here](https://github.com/jonesmg/ALFALFA_Lega
 ![Select ancillary files](https://github.com/jonesmg/ALFALFA_Legacy/blob/docs/docs/images/nrao_ancillary.jpg)
 <br />
 
-7. You will receive an email from `do-not-reply@nrao.edu` letting you know your request has been submitted. After a while, you will receive another email and another email when the data is ready to be downloaded. The email will contain both a link to a webpage where you can download the data, or a `wget` command that you can copy into a terminal.
+7. You will receive an email from `do-not-reply@nrao.edu` letting you know your request has been submitted. After a while, you will receive another email when the data is ready to be downloaded. The email will contain both a link to a webpage where you can download the data, or a `wget` command that you can copy into a terminal.
 <br />
 
 ## Remote viewing in CARTA
