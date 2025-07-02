@@ -22,7 +22,7 @@ Basic instructions are available  [here](https://github.com/jonesmg/ALFALFA_Lega
 6. If you want all the cubes, weight maps, and continuum files for a particular grid ID, check the box that says, "Include ancillary files" when it pops up. It is usally a good idea to select to receive the data as a single tar file.
 ![Select ancillary files](https://github.com/jonesmg/ALFALFA_Legacy/blob/docs/docs/images/nrao_ancillary.jpg)
 
-7. You will receive an email from `do-not-reply@nrao.edu` letting you know your request has been submitted, and another email when the data is ready to be downloaded.
+7. You will receive an email from `do-not-reply@nrao.edu` letting you know your request has been submitted. After a while, you will receive another email and another email when the data is ready to be downloaded. The email will contain both a link to a webpage where you can download the data, or a `wget` command that you can copy into a terminal.
 
 ## Remote viewing in CARTA
 The NRAO archive also offers the option to load an image data product into a CARTA server remotely. In order to do this, follow steps 1-4 above, and then undertake the following steps:
@@ -33,4 +33,4 @@ a. Click the blue "View in CARTA" button
 b. Note that the popup now specifies "Visualize images with CARTA"
 ![Pop-up for CARTA in NRAO archive](https://github.com/jonesmg/ALFALFA_Legacy/blob/docs/docs/images/nrao_launch_carta.jpg)
 
-c. Submit the request and you will receive an email from `do-not-reply@nrao.edu` letting you know your request has been submitted, and another email when the data is ready to be downloaded.
+c. Submit the request and you will receive an email from `do-not-reply@nrao.edu` letting you know your request has been submitted. When the CARTA server is ready, you will receive an email with a link that you can use to launch the CARTA server. Note that this can take a few hours, and the CARTA server is only active for an hour. Thus, this has limited utility but can be very useful if you are somewhere with limited internet capacity and want to view grids remotely, rather than downloading them.
