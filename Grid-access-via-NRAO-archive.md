@@ -7,6 +7,7 @@ Basic instructions are available  [here](https://github.com/jonesmg/ALFALFA_Lega
 1. Navigate to the [NRAO data archive](https://data.nrao.edu/).
 ![NRAO archive landing page](https://github.com/jonesmg/ALFALFA_Legacy/blob/docs/docs/images/nrao_archive_landing_page.jpg)
 
+
 2. Click on the button that says, "View Images" under the blue bar. **You must not skip this step.**
 ![Select "View Images" in NRAO archive](https://github.com/jonesmg/ALFALFA_Legacy/blob/docs/docs/images/nrao_view_images.jpg)
 
