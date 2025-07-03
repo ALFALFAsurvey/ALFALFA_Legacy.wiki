@@ -2,6 +2,8 @@
 The ALFALFA data are now available on the [NRAO archive](https://data.nrao.edu/portal/#/).
 Basic instructions are available  [here](https://github.com/jonesmg/ALFALFA_Legacy/blob/main/docs/grid_access.md). Here we document these instructions with images demonstrating the steps, in addition to how to view the grids via [CARTA](https://carta.readthedocs.io/en/latest/). A summary of the grids and ancillary files is [here](https://github.com/jonesmg/ALFALFA_Legacy/wiki/Grid-and-ancillary-files). The authoritative source for ALFALFA data is [Haynes et al. 2018](https://ui.adsabs.harvard.edu/abs/2018ApJ...861...49H/abstract). 
 
+There is example code to work out which grid your source(s) might be in the [notebooks](../tree/docs/notebooks) folder of this repository.
+
 ## Find and download grids
 
 1. Navigate to the [NRAO data archive](https://data.nrao.edu/).
