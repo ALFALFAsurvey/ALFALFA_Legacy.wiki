@@ -6,7 +6,7 @@ Observatory. During the course of these observations, the Arecibo Observatory wa
 
 These data are the work of the entire ALFALFA
 collaboration who have contributed to the many aspects of the
-survey over the years. [Put key papers in here: Giovanelli+05, Haynes+18?] ___[DO WE WANT AST NUMBERS?]___ The ALFALFA team at Cornell has been supported by NSF grants AST-0607007, AST-1107390, and
+survey over the years, including generations of students from the Undergraduate ALFALFA Team. ___[DO WE WANT AST NUMBERS?]___ The ALFALFA team at Cornell has been supported by NSF grants AST-0607007, AST-1107390, and
 AST-1714828 and grants from the Brinson Foundation.
 Participation of the Undergraduate ALFALFA Team has been
 made possible by NSF grants AST-0724918, AST-0725267,
