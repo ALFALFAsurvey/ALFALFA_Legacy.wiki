@@ -1,7 +1,7 @@
 ## Kristine's second try:
 
 ALFALFA observations were obtained with the Arecibo
-Observatory. During the course of these observations, the Arecibo Observatory was part of the National Astronomy and Ionosphere Center (NAIC), operated by Cornell University under a cooperative agreement with the National Science Foundation (NSF). Publications using ALFALFA data should cite [Giovanelli et al. 2005](https://ui.adsabs.harvard.edu/abs/2005AJ....130.2598G/abstract) and [Haynes et al. 2018](https://ui.adsabs.harvard.edu/abs/2018ApJ...861...49H/abstract), the definitive references for the survey.  
+Observatory. During the course of these observations, the Arecibo Observatory was part of the National Astronomy and Ionosphere Center (NAIC), operated by Cornell University under a cooperative agreement with the National Science Foundation (NSF). Publications using ALFALFA data should cite [Giovanelli et al. (2005)](https://ui.adsabs.harvard.edu/abs/2005AJ....130.2598G/abstract) and [Haynes et al. (2018)](https://ui.adsabs.harvard.edu/abs/2018ApJ...861...49H/abstract), the definitive references for the survey.  
 
 
 ALFALFA data products are the work of the entire ALFALFA
