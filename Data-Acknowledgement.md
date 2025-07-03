@@ -1,4 +1,4 @@
-## Kristine's second try:
+## Proposed acknowledgement (to be tagged to the data collections in archives, on github, on webpages, etc). 
 
 ALFALFA observations were obtained from 2005-2012 with the Arecibo
 Observatory, which operated from 1963 until its untimely collapse in 2020. At the time the data were taken, the Arecibo Observatory was part of the National Astronomy and Ionosphere Center (NAIC), operated by Cornell University under a cooperative agreement with the National Science Foundation (NSF). These data products are the work of the entire ALFALFA
