@@ -12,3 +12,8 @@ You will then want to "grab" the "max" line of the histogram scaling and move it
 # Play through the cube
 In the bottom right panel of CARTA, select the "Animator" tab. You can then click the arrow to play through the cube, or use the other controls to otherwise move through the cube.
 ![Animator tab and cube play button in CARTA](https://github.com/jonesmg/ALFALFA_Legacy/blob/docs/docs/images/carta_play_cube.jpg)
+
+# Plot a spectrum
+## Draw a region
+In order to plot a spectrum in CARTA, you first want to draw a region for which the spectrum will be calculated. Hover your mouse in the image window and click the third button from the left, which is a square. Clicking it once activates the ability to draw a region (rectangular by default), and clicking it a second time enables the selection of a region type. Rectangle or ellipse are both reasonable options.
+![Select region button in viewer](https://github.com/jonesmg/ALFALFA_Legacy/blob/docs/docs/images/carta_region_select.jpg)
