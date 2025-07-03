@@ -25,8 +25,11 @@ The ALFALFA grids have a spatial extent of 2.4&deg;x2.4&deg;. The grids are spac
 The grids have two Stokes axes: these are the LL and RR polarizations. The two Stokes parameters can be averaged together to produce Stokes I. Note that which axis is LL and which RR is unclear but that as HI emission is unpolarized, averaging to Stokes I is the appropriate approach to take. The two separate polarizations are included because RFI can be strongly polarized, or a single polarization can be flagged. Thus examining the two polarizations can be used to help verify the validity of a detection.
 
 ## Useful tools for grids
-Notebooks for working with the grids can be found in the [notebooks](https://github.com/jonesmg/ALFALFA_Legacy/tree/docs/notebooks) folder of this repository. Briefly, these are:
-- [example_DECaLS_overlay.ipynb](https://github.com/jonesmg/ALFALFA_Legacy/blob/docs/notebooks/example_DECaLS_overlay.ipynb): How to create a total intensity HI map and overlay on a DECaLS optical image
+Notebooks for working with the grids can be found in the [notebooks](../tree/docs/notebooks) folder of this repository. Briefly, these are:
+- [example_DECaLS_overlay.ipynb](../blob/docs/notebooks/example_DECaLS_overlay.ipynb): How to create a total intensity HI map and overlay on a DECaLS optical image
+- [GridFind.ipynb](../blob/main/notebooks/GridFind.ipynb): How to plot grids, and find which grid a sky position is located in
+- [PlotGridCatalogue.ipynb](../blob/docs/notebooks/PlotGridCatalogue.ipynb): Make plots of the ALFALFA 100 catalogue with ALFALFA grids overlaid
+
 
 ## Notes on special grids
 There is one grid that exists outside of the standard ALFALFA grid. This is 1234+06, which was created to capture the long tail of NGC 4532 ([Koopmann+ 2008](https://ui.adsabs.harvard.edu/abs/2008ApJ...682L..85K/abstract)).
