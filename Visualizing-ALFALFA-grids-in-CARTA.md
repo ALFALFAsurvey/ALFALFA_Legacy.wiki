@@ -4,4 +4,4 @@ If you have [obtained the data from the NRAO archive](Grid-access-via-NRAO-archi
 
 # Load a grid into CARTA
 Launch CARTA and select a (updated) grid to load in. In the bottom left panel, change the histogram scaling to be for the entire cube instead of per channel. Say "OK" when the warning pops up - it will only take a few seconds to recalculate.
-![Change histogram scaling in CARTA](../blob/docs/docs/images/carta_cube_scaling.jpg)
+![Change histogram scaling in CARTA](https://github.com/jonesmg/ALFALFA_Legacy/blob/docs/docs/images/carta_cube_scaling.jpg)
