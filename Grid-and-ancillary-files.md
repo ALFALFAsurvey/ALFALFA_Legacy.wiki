@@ -107,7 +107,7 @@ SURVEY  = 'ALFALFA '           / Survey Name
 
 # Weights maps
 
-The weights maps should be thought of as rough estimates of the probability that the data is bad. They are not normalize across cubes.
+Weights maps are not statistical weights, but should be thought of as quality flags, or rough estimates of the probability that the data is bad. The value roughly represents the fraction of data flagged, removed, or missing at each pixel/channel, with lower values representing pixels with large amounts of flagged or missing from many different causes. Please note that values are not normalized to 1, nor are they normalized across cubes, and any attempt to use them in this way should be approached with extreme caution.
 
 # Continuum Files:
 Continuum files measure the continuum emission at 21cm, and provide a way to measure and normalize, e.g., flux cubes across scales.
