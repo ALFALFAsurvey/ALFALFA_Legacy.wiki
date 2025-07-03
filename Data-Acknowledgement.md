@@ -1,11 +1,7 @@
 ## Kristine's second try:
 
 ALFALFA observations were obtained with the Arecibo
-Observatory. At the time the data were taken, The Arecibo Observatory [__UPDATE THIS? XXXX__]. [___THIS IS OLD. *Update this to reflect stewardship at time of collapse?* has been operated by___
-___SRI International under a cooperative agreement with the___
-___National Science Foundation (AST-1100968) and in alliance___
-___with Ana G. Mèndez-Universidad Metropolitana and the___
-___Universities Space Research Association___]. The survey team thanks the staff
+Observatory. During the course of these observations, the Arecibo Observatory was part of the National Atmospheric and Ionospheric Center (NAIC), operated by Cornell University under a cooperative agreement with the National Science Foundation (NSF). Publications using these data should cite Giovanelli et al. 2005 and Haynes et al. 2018.  The definitive references for    The survey team thanks the staff
 of the Arecibo Observatory, especially Phil Perillat, Ganesh
 Rajagopalan, Arun Venkataraman, Hector Hérnandez, and the
 telescope operations group for their outstanding support of the
