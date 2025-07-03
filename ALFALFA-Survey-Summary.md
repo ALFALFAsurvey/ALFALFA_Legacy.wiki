@@ -6,5 +6,5 @@ The ALFALFA survey was intended to cover two sky areas at high Galactic latitude
 
 [Link to ADS Public Library of References about ALFALFA Survey Design and Catalogs](https://ui.adsabs.harvard.edu/public-libraries/tOzcZDu_TBmZI9nS74KM_Q)
 
-[Link to ADS Public Library of ALFALFA Results Papers](https://ui.adsabs.harvard.edu/public-libraries/3ZQifdHSRYeOYc6cm7btRQ)
+[Link to ADS Public Library of ALFALFA Team Publications](https://ui.adsabs.harvard.edu/public-libraries/3ZQifdHSRYeOYc6cm7btRQ)
 
