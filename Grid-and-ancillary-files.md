@@ -1,10 +1,11 @@
 This page includes important information on the ALFALFA grids and the accompanying ancillary files; the authoritative source is [Haynes et al. 2018](https://ui.adsabs.harvard.edu/abs/2018ApJ...861...49H/abstract). For directions on accessing the grids via the NRAO archive, go [here](https://github.com/jonesmg/ALFALFA_Legacy/wiki/Grid-access-via-NRAO-archive).
 
 
-## Grids
+# Grids
 The ALFALFA grids are split into four spectral ranges. These spectral ranges overlap slightly, to ensure that galaxies always fall fully within a single grid.
-| Grid    | Velocity range (km/s, heliocentric optical = cz) |
+| Grid    | Velocity range (km/s) |
 | -------- | ------- |
+|           | heliocentric optical = cz |
 | a       | -2000 to 3300    |
 | b       | 2500 to 7950     |
 | c      | 7200 to 12,800   |
@@ -15,17 +16,28 @@ The channels are spaced 24.4 kHz apart, which corresponds to 5.1 km/s at 1420.40
 
  Note that the data at velocities from -120 km/s to 120 km/s contain the emission from the Milky Way, which is not reliably traced by ALFALFA because of the baselining scheme adopted (see [Haynes et al. 2018](https://ui.adsabs.harvard.edu/abs/2018ApJ...861...49H/abstract) for details). **The data from -120 km/s to 120 km/s should not be used for science.** Consider using the [GALFA survey data](https://sites.google.com/site/galfahi/) in this velocity range instead.
 
-### Spatial information
+## Spatial information
 The ALFALFA grids have a spatial extent of 2.4&deg;x2.4&deg;. The grids are spaced regulary, with grid centers separated by 8 minutes in right acsension and 2&deg; in declination. The pixel size is 1', and the grid shape is 144x144 pixels. The grids overlap spatially so that (unresolved) sources always fall fully within a single grid spatially.
 
-### Stokes information
+## Stokes information
 The grids have two Stokes axes: these are the LL and RR polarizations. The two Stokes parameters can be averaged together to produce Stokes I. Note that which axis is LL and which RR is unclear but that as HI emission is unpolarized, averaging to Stokes I is the appropriate approach to take. The two separate polarizations are included because RFI can be strongly polarized, or a single polarization can be flagged. Thus examining the two polarizations can be used to help verify the validity of a detection.
 
-### Useful tools for grids
+## Useful tools for grids
 Notebooks for working with the grids can be found in the [notebooks](https://github.com/jonesmg/ALFALFA_Legacy/tree/docs/notebooks) folder of this repository. Briefly, these are:
 - [example_DECaLS_overlay.ipynb](https://github.com/jonesmg/ALFALFA_Legacy/blob/docs/notebooks/example_DECaLS_overlay.ipynb): How to create a total intensity HI map and overlay on a DECaLS optical image
 
-### Detailed grid header
+## Notes on special grids
+There is one grid that exists outside of the standard ALFALFA grid. This is 1234+06, which was created to capture the long tail of NGC 4532 ([Koopmann+ 2008](https://ui.adsabs.harvard.edu/abs/2008ApJ...682L..85K/abstract)).
+
+Additionally, there are a few grids that were not baselined or flatfielded. This is clearly represented in the name of these grids when downloaded from the NRAO archive, and these grids should be used with caution. These grids are:
+- 0724+09
+- 0732+01
+- 1628+17
+- 1636+09
+- 1636+29
+- 2148+19
+
+## Detailed grid header
 Grids contain four axes:
 - two spatial axes of 144 pixels. 
 - a frequency axis in heliocentric frequency units (the grid is defined in frequency -- the spacing is uniform in frequency)
@@ -88,10 +100,10 @@ SURVEY  = 'ALFALFA '           / Survey Name
 </pre>
 
 
-## Weights maps
+# Weights maps
 
 The weights maps should be thought of as rough estimates of the probability that the data is bad. They are not normalize across cubes.
 
-## Continuum Files:
+# Continuum Files:
 Continuum files measure the continuum emission at 21cm, and provide a way to measure and normalize, e.g., flux cubes across scales.
 
