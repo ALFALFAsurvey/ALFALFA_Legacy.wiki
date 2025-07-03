@@ -15,6 +15,8 @@ survey over the years. Their research was supported by grants from a variety of 
 ------------------------
 -------------------------
 
+##For context, will be removed when we are happy:
+
 #### For reference, this is the acknowledgement in Haynes+18: 
 
 The authors acknowledge the work of the entire ALFALFA collaboration who have contributed to the many aspects of the survey over the years. The ALFALFA team at Cornell has been supported by NSF grants AST-0607007, AST-1107390, and AST-1714828 and grants from the Brinson Foundation. Participation of the Undergraduate ALFALFA Team has been made possible by NSF grants AST-0724918, AST-0725267, AST-0725380, AST-0902211, AST-0903394, AST-1211005, AST-1637339, AST-1637271, AST-1637299, AST-1637262, and AST-1637276. EAKA is supported by the WISE research program, which is financed by the Netherlands Organisation for Scientific Research (NWO). BRK acknowledges the National Radio Astronomy Observatory (NRAO). The NRAO is a facility of the National Science Foundation operated under cooperative agreement by Associated Universities, Inc. MGJ acknowledges support from grant AYA2015-65973-C3-1-R (MINECO/FEDER, UE). We thank Dmitry Makarov for comments and suggestions on cross-identifications.
