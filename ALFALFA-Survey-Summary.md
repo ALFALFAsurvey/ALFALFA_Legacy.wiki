@@ -3,3 +3,5 @@ The Arecibo Legacy Fast ALFA (ALFALFA) Survey used the seven-horn Arecibo L-band
 The ALFALFA survey was intended to cover two sky areas at high Galactic latitude, one in the northern Galactic hemisphere 07h30m < R.A. < 16h30m, 0 < Dec. < +36 and one in the southern hemisphere, 22h < R.A. < 03h, 0 < Dec. < +36. For various practical reasons, the final sky area, depicted in Figure 1 of [Haynes et al . (2018)](https://ui.adsabs.harvard.edu/abs/2018ApJ...861...49H/abstract) and in Figure 1 of Jones et al. (2018), is somewhat reduced near the edges.
 
 [Link to ADS Public Library of References about ALFALFA Survey Design and Catalogs](https://ui.adsabs.harvard.edu/public-libraries/tOzcZDu_TBmZI9nS74KM_Q)
+
+[Link to ADS Public Library of ALFALFA Results Papers](https://ui.adsabs.harvard.edu/public-libraries/3ZQifdHSRYeOYc6cm7btRQ)
