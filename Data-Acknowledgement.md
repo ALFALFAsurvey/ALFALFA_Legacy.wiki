@@ -12,6 +12,10 @@ Observatory. At the time the data were taken, the Arecibo Observatory was part o
 collaboration who have contributed to the many aspects of the
 survey over the years. Their research was supported by grants from a variety of agencies, including the NSF and the Brinson Foundation."
 
+------------------------
+-------------------------
+
+# For reference, this is the acknowledgement in Haynes+18: 
 
 ## MODIFIED FROM HAYNES+18 (Kristine's First Try)
 
