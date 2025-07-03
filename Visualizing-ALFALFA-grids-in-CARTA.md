@@ -5,3 +5,10 @@ If you have [obtained the data from the NRAO archive](Grid-access-via-NRAO-archi
 # Load a grid into CARTA
 Launch CARTA and select a (updated) grid to load in. In the bottom left panel, change the histogram scaling to be for the entire cube instead of per channel. Say "OK" when the warning pops up - it will only take a few seconds to recalculate.
 ![Change histogram scaling in CARTA](https://github.com/jonesmg/ALFALFA_Legacy/blob/docs/docs/images/carta_cube_scaling.jpg)
+
+You will then want to "grab" the "max" line of the histogram scaling and move it to the green highlighted section to get a reasonable scaling. You can also play with all the scaling parameters further to find your ideal image stretch.
+![Update histogram scaling in CARTA](https://github.com/jonesmg/ALFALFA_Legacy/blob/docs/docs/images/carta_slide_hist.jpg)
+
+# Play through the cube
+In the bottom right panel of CARTA, select the "Animator" tab. You can then click the arrow to play through the cube, or use the other controls to otherwise move through the cube.
+![Animator tab and cube play button in CARTA](https://github.com/jonesmg/ALFALFA_Legacy/blob/docs/docs/images/carta_play_cube.jpg)
