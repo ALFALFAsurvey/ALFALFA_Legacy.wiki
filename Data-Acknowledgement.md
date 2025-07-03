@@ -5,7 +5,7 @@ Observatory, which operated from 1963 until its untimely collapse in 2020. At th
 collaboration who have contributed to the many aspects of the
 survey over the years, including generations of students from the Undergraduate ALFALFA Team. Their research was supported by grants from a variety of agencies, including the NSF and Brinson Foundation. The ALFALFA team is indebted to - and mourns the loss of - survey lead Riccardo Giovanelli, who was an inspiration to us all. 
 
-Publications using ALFALFA data should cite [Giovanelli et al. (2005)](https://ui.adsabs.harvard.edu/abs/2005AJ....130.2598G/abstract) and [Haynes et al. (2018)](https://ui.adsabs.harvard.edu/abs/2018ApJ...861...49H/abstract), the definitive references for the survey. The following acknowledgement should also be included:
+Publications using ALFALFA data should cite [Giovanelli et al. (2005)](https://ui.adsabs.harvard.edu/abs/2005AJ....130.2598G/abstract) and [Haynes et al. (2018)](https://ui.adsabs.harvard.edu/abs/2018ApJ...861...49H/abstract), the definitive references for the survey. We also request that the following acknowledgement be included:
 
 ## MODIFIED FROM HAYNES+18 (Kristine's First Try)
 
