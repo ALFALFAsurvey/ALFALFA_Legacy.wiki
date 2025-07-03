@@ -6,11 +6,13 @@ The UAT was established in conjunction with ALFALFA (Arecibo Legacy Fast ALFA), 
 (insert map with schools indicated)
 
 References:
+
 [Koopmann et al. 2020](https://ui.adsabs.harvard.edu/abs/2019BAAS...51g..69K/abstract), 'Integrating Undergraduate Research and Faculty Development in a Legacy Astronomy Research Project', BAAS, 51, 69
 
 [Troischt, P., Koopmann, R. A., et al. 2016,](https://www.cur.org/wp-content/uploads/2023/09/Summer_16_troischt_et_al.pdf) 'The Undergraduate ALFALFA Team: A Collaborative Model for Undergraduate Research in Major Long-term Astronomy Projects', Council on Undergraduate Research Quarterly, Summer 2016
 
 [Odekon, M. C., Koopmann, R. A., O'Donoghue, A., Haynes, M. P. 2015,](https://subscribe.mercury-messenger.org/archive#&gid=4088&pid=1) 'Harvesting ALFALFA', Mercury, Vol 44, No 3., 31
+
 
 [Link to ADS Public Library of Undergraduate ALFALFA Team Papers about the Project Model](https://ui.adsabs.harvard.edu/public-libraries/NvUvSFXGSGCY61__2FwVlQ)
 
