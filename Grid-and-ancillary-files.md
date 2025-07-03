@@ -1,4 +1,6 @@
-This page includes important information on the ALFALFA grids and the accompanying ancillary files; the authoritative source is [Haynes et al. 2018](https://ui.adsabs.harvard.edu/abs/2018ApJ...861...49H/abstract). For directions on accessing the grids via the NRAO archive, go [here](https://github.com/jonesmg/ALFALFA_Legacy/wiki/Grid-access-via-NRAO-archive).
+This page includes important information on the ALFALFA grids and the accompanying ancillary files; the authoritative source is [Haynes et al. 2018](https://ui.adsabs.harvard.edu/abs/2018ApJ...861...49H/abstract). For directions on accessing the grids via the NRAO archive, go [here](wiki/Grid-access-via-NRAO-archive).
+
+There is example code to work out which grid your source(s) might be in the [notebooks](tree/docs/notebooks) folder of this repository.
 
 
 # Grids
