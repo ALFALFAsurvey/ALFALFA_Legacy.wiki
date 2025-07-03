@@ -1,19 +1,9 @@
 ## Kristine's second try:
 
 ALFALFA observations were obtained with the Arecibo
-Observatory. During the course of these observations, the Arecibo Observatory was part of the National Astronomy and Ionosphere Center (NAIC), operated by Cornell University under a cooperative agreement with the National Science Foundation (NSF). Publications using ALFALFA data should cite [Giovanelli et al. (2005)](https://ui.adsabs.harvard.edu/abs/2005AJ....130.2598G/abstract) and [Haynes et al. (2018)](https://ui.adsabs.harvard.edu/abs/2018ApJ...861...49H/abstract), the definitive references for the survey.  
-
-
-ALFALFA data products are the work of the entire ALFALFA
+Observatory. During the course of these observations, the Arecibo Observatory was part of the National Astronomy and Ionosphere Center (NAIC), operated by Cornell University under a cooperative agreement with the National Science Foundation (NSF). Publications using ALFALFA data should cite [Giovanelli et al. (2005)](https://ui.adsabs.harvard.edu/abs/2005AJ....130.2598G/abstract) and [Haynes et al. (2018)](https://ui.adsabs.harvard.edu/abs/2018ApJ...861...49H/abstract), the definitive references for the survey. The data products are the work of the entire ALFALFA
 collaboration who have contributed to the many aspects of the
-survey over the years, including generations of students from the Undergraduate ALFALFA Team. _ The ALFALFA team at Cornell has been supported by NSF grants AST-0607007, AST-1107390, and
-AST-1714828 and grants from the Brinson Foundation.
-Participation of the Undergraduate ALFALFA Team has been
-made possible by NSF grants AST-0724918, AST-0725267,
-AST-0725380, AST-0902211, AST-0903394, AST-1211005,
-AST-1637339, AST-1637271, AST-1637299, AST-1637262,
-and AST-1637276. 
-
+survey over the years, including generations of students from the Undergraduate ALFALFA Team. Their research was supported by grants from a variety of agencies, including the NSF and Brinson Foundation.  
 
 ## MODIFIED FROM HAYNES+18 (Kristine's First Try)
 
