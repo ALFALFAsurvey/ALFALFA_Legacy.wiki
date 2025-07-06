@@ -13,6 +13,7 @@ References:
 
 [Odekon, M. C., Koopmann, R. A., O'Donoghue, A., Haynes, M. P. 2015,](https://subscribe.mercury-messenger.org/archive#&gid=4088&pid=1) 'Harvesting ALFALFA', Mercury, Vol 44, No 3., 31
 
+[Link to AAS Education Committee Blog post about the UAT](https://aas.org/posts/news/2021/09/undergraduate-alfalfa-team-model-undergraduate-research-within-community)
 
 [Link to ADS Public Library of Undergraduate ALFALFA Team Papers about the Project Model](https://ui.adsabs.harvard.edu/public-libraries/NvUvSFXGSGCY61__2FwVlQ)
 
