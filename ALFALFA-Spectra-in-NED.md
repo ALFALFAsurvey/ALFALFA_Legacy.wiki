@@ -1,5 +1,6 @@
-Tutorial on How to Access the [Spectral Data of ALFALFA objects from NED on ALFALFA Objects](https://ned.ipac.caltech.edu/inrefcode?refcode=2018ApJ...861...49H&search_type=Search)
+This is a short tutorial on How to Access the [Spectral Data of ALFALFA objects from NED on ALFALFA Objects](https://ned.ipac.caltech.edu/inrefcode?refcode=2018ApJ...861...49H&search_type=Search)
 
+## Final all ALFALFA data in NED ##
 1. Go to: NASA/IPAC Extragalactic Database ([NASA/IPAC Extragalactic Database](https://ned.ipac.caltech.edu/)).
 Access to The ALFALFA Extragalactic HI Source Catalog
 2. On the menu, “Search Objects” → “In Refcode”, as shown below. You will be directed to a new page, which has a blank to fill in the Refcode.
@@ -7,7 +8,8 @@ Access to The ALFALFA Extragalactic HI Source Catalog
 ![How to search the Refcode](https://github.com/ALFALFAsurvey/ALFALFA_Legacy/blob/dfd018752fb46596241ba7c6c1618c52f83fc69c/docs/NEDrefcode.png)
 
 3. The refcode of ALFALFA is 2018ApJ...861...49H, after typing in, click go (or press enter on keyboard)
-Accessing a Specific Galaxy
+
+##Accessing a Specific Galaxy##
 1. On the menu, “Search Objects” → “By Name”, as shown below. You will be directed to a new page, which has a blank to fill in the Object Name.
 
 ![Example Named Object Search](https://github.com/ALFALFAsurvey/ALFALFA_Legacy/blob/dfd018752fb46596241ba7c6c1618c52f83fc69c/docs/NEDnamedObject.png)
