@@ -15,6 +15,6 @@ Accessing a Specific Galaxy
 2. Enter a galaxy name that is within The ALFALFA Extragalactic HI Source Catalog, e.g. NGC7769.
 3. After clicking on “Go” (or Enter on the Keyboard), the search results will appear. Click on “Spectra” to access the data.
 
-![Example ALFALFA Spectra in NED](docs/NEDexamplespectra.png)
+![Example ALFALFA Spectra in NED](https://github.com/ALFALFAsurvey/ALFALFA_Legacy/blob/dfd018752fb46596241ba7c6c1618c52f83fc69c/docs/NEDexamplespectra.png)
 
 The reference code for your galaxy is given under “Reference”, this can be used in the above steps to find further information. 
