@@ -2,7 +2,7 @@
 The ALFALFA data are now available on the [NRAO archive](https://data.nrao.edu/portal/#/).
 Basic instructions are available  [here](https://github.com/jonesmg/ALFALFA_Legacy/blob/main/docs/grid_access.md). Here we document these instructions with images demonstrating the steps, in addition to how to view the grids via [CARTA](https://carta.readthedocs.io/en/latest/). A summary of the grids and ancillary files is [here](Grid-and-ancillary-files). The authoritative source for ALFALFA data is [Haynes et al. 2018](https://ui.adsabs.harvard.edu/abs/2018ApJ...861...49H/abstract). 
 
-There is example code to work out which grid your source(s) might be in the [notebooks](../tree/docs/notebooks) folder of this repository.
+There is example code to work out which grid your source(s) might be in the [notebooks](../tree/main/notebooks) folder of this repository.
 
 ## Find and download grids
 
@@ -50,6 +50,6 @@ The ALFALFA grids (and spectra and catalogs) are available to access and work wi
 
 Users will need a free [Sciserver](https://www.sciserver.org/) account, then can access the ALFALFA dataset by creating a Compute Container on SciServer with the ALFALFA data volume attached. A Compute container is an online area in which Jupyter Notebooks (or other code) can be run to interact locally with the data, and also provides file system access to download data cubes, spectra and catalogs. 
 
-There is example code to work with in the [notebooks](../tree/docs/notebooks) folder of this repository.
+There is example code to work with in the [notebooks](../tree/main/notebooks) folder of this repository.
 
 The version of the ALFALFA grids on Sciserver is updated from that available on the NRAO archive. ALFALFA grids_v2 have had their fits headers corrected. 
