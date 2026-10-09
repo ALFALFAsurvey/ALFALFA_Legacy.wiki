@@ -23,4 +23,10 @@ This is a short tutorial on How to Access the [Spectral Data of ALFALFA objects 
 
 The reference code for your galaxy is given under “Reference”, this can be used in the above steps to find further information. 
 
-#ALFALFA Spectra in Sciserver
+# ALFALFA Spectra in Sciserver
+
+The ALFALFA spectra (and grids and catalogs) are available to access and work with in the [Sciserver](https://www.sciserver.org/) online platform which provides an online environment for server-side analysis of big data sets. 
+
+Users will need a free [Sciserver](https://www.sciserver.org/) account, then can access the ALFALFA dataset by creating a Compute Container on SciServer with the ALFALFA data volume attached. A Compute container is an online area in which Jupyter Notebooks (or other code) can be run to interact locally with the data, and also provides file system access to download data cubes, spectra and catalogs. 
+
+There is example code to work with in the [notebooks](../tree/main/notebooks) folder of this repository.
