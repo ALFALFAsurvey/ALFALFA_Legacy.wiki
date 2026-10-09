@@ -52,4 +52,4 @@ Users will need a free [Sciserver](https://www.sciserver.org/) account, then can
 
 There is example code to work with in the [notebooks](../tree/main/notebooks) folder of this repository.
 
-The version of the ALFALFA grids on Sciserver is updated from that available on the NRAO archive. ALFALFA grids_v2 have had their fits headers corrected. 
+The version of the ALFALFA grids on Sciserver is updated from that available on the NRAO archive. ALFALFA ``_v2.fits`` grid files (spectral, continuum and the associated weights files) have had information including co-ordinates updates in the fits headers using the method described in the [FITS_header_cleaner.ipynb](../tree/main/notebooks/FITS_header_cleaner.ipynb) in the [notebooks](../tree/main/notebooks) folder of this repository.
