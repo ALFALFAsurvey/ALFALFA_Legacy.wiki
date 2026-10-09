@@ -50,4 +50,6 @@ The ALFALFA grids (and spectra and catalogs) are available to access and work wi
 
 Users will need a free [Sciserver](https://www.sciserver.org/) account, then can access the ALFALFA dataset by creating a Compute Container on SciServer with the ALFALFA data volume attached. A Compute container is an online area in which Jupyter Notebooks (or other code) can be run to interact locally with the data, and also provides file system access to download data cubes, spectra and catalogs. 
 
+There is example code to work with in the [notebooks](../tree/docs/notebooks) folder of this repository.
+
 The version of the ALFALFA grids on Sciserver is updated from that available on the NRAO archive. ALFALFA grids_v2 have had their fits headers corrected. 
