@@ -1,6 +1,8 @@
+# Access ALFALFA Spectra in NED
+
 This is a short tutorial on How to Access the [Spectral Data of ALFALFA objects from NED on ALFALFA Objects](https://ned.ipac.caltech.edu/inrefcode?refcode=2018ApJ...861...49H&search_type=Search)
 
-### Find all ALFALFA data in NED ###
+## Find all ALFALFA data in NED ##
 1. Go to: NASA/IPAC Extragalactic Database ([NASA/IPAC Extragalactic Database](https://ned.ipac.caltech.edu/)).
 
 ## Access to The ALFALFA Extragalactic HI Source Catalog ##
@@ -20,3 +22,5 @@ This is a short tutorial on How to Access the [Spectral Data of ALFALFA objects 
 ![Example ALFALFA Spectra in NED](https://github.com/ALFALFAsurvey/ALFALFA_Legacy/blob/dfd018752fb46596241ba7c6c1618c52f83fc69c/docs/NEDexamplespectra.png)
 
 The reference code for your galaxy is given under “Reference”, this can be used in the above steps to find further information. 
+
+#ALFALFA Spectra in Sciserver
