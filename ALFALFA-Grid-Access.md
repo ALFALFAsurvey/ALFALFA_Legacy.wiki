@@ -43,3 +43,11 @@ b. Note that the popup now specifies "Visualize images with CARTA"
 ![Pop-up for CARTA in NRAO archive](https://github.com/jonesmg/ALFALFA_Legacy/blob/docs/docs/images/nrao_launch_carta.jpg)
 
 c. Submit the request and you will receive an email from `do-not-reply@nrao.edu` letting you know your request has been submitted. When the CARTA server is ready, you will receive an email with a link that you can use to launch the CARTA server. Note that this can take a few hours, and the CARTA server is only active for an hour. Thus, this has limited utility but can be very useful if you are somewhere with limited internet capacity and want to view grids remotely, rather than downloading them.
+
+# ALFALFA Grid access via SciServer
+
+The ALFALFA grids (and spectra and catalogs) are available to access and work with in the [Sciserver](https://www.sciserver.org/) online platform which provides an online environment for server-side analysis of big data sets. 
+
+Users will need a free [Sciserver](https://www.sciserver.org/) account, then can access the ALFALFA dataset by creating a Compute Container on SciServer with the ALFALFA data volume attached. A Compute container is an online area in which Jupyter Notebooks (or other code) can be run to interact locally with the data, and also provides file system access to download data cubes, spectra and catalogs. 
+
+The version of the ALFALFA grids on Sciserver is updated from that available on the NRAO archive. ALFALFA grids_v2 have had their fits headers corrected. 
