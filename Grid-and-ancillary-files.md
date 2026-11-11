@@ -59,7 +59,7 @@ Grids missing from SciServer
 | 1052+13 | d                | horrible RFI (FAA on) so skycov poor; loads w errors |
 | 1108+31 | a                | Replaced with corrected version |
 | 1132+23 | d                | not generated for unknown reason | Also missing in NRAO archive (KLM) | 
-| 1234+06 | b, c, d          | |
+| 1234+06 | b, c, d          | | Also missing in NRAO archive (KLM) | 
 | 1508+27 | c, d             | |
 | 1532+19 | a, b, c, d       | |
 | 1532+21 | a, b, c, d       | | 
