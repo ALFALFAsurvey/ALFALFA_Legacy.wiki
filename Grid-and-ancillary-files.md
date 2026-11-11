@@ -46,9 +46,9 @@ Additionally, there are a few grids that were not baselined or flatfielded. This
 ## Notes on missing grids
 
 Grids missing from SciServer
-| Grid    | Missing Tunings  | Martha Notes |
-| ------  | ---------------- | ------ |
-| 0012+13 | a                |  Replaced with corrected version |
+| Grid    | Missing Tunings  | Martha Notes | Checks | 
+| ------  | ---------------- | ------ | ------ | 
+| 0012+13 | a                |  Replaced with corrected version | Also missing in NRAO archive | 
 | 0020+11 | a                | Replaced with corrected version |
 | 0100+03 | a                | Replaced with corrected version |
 | 0108+03 | b                | Replaced with corrected version |
