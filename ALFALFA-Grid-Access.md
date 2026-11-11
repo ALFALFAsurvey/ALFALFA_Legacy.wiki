@@ -6,6 +6,8 @@ Basic instructions are available  [here](https://github.com/jonesmg/ALFALFA_Lega
 
 There is example code to work out which grid your source(s) might be in the [notebooks](../tree/main/notebooks) folder of this repository.
 
+**IMPORTANT**: The NRAO archive hosts the ALFALFA grids in their original form. The headers in these FITS files use some out of date keywords and have offset world coordinate systems (WCS). Use the [load_grid](https://github.com/ALFALFAsurvey/ALFALFA_Legacy/blob/main/scripts/load_grid.py) function when reading grids in Python. This will automatically apply corrections to the header on the fly. These corrections are explained further in the [FITS_header_cleaner.ipynb](https://github.com/ALFALFAsurvey/ALFALFA_Legacy/blob/main/notebooks/FITS_header_cleaner.ipynb) notebook in the [notebooks](https://github.com/ALFALFAsurvey/ALFALFA_Legacy/blob/main/notebooks) folder. Note that the WCS correction is imperfect and we generally advise the use of the catalog source coordinates or optical counterpart coordinates whenever feasible.
+
 ## Find and download grids
 
 1. Navigate to the [NRAO data archive](https://data.nrao.edu/).
@@ -54,4 +56,4 @@ Users will need a free [Sciserver](https://www.sciserver.org/) account, then can
 
 There is example code to work with in the [notebooks](../tree/main/notebooks) folder of this repository.
 
-The version of the ALFALFA grids on Sciserver is updated from that available on the NRAO archive. Sciserver hosts the ALFALFA ``_v2.fits`` grid files (spectral, continuum and the associated weights files) which have had information including co-ordinates updates in the fits headers using the method described in the [FITS_header_cleaner.ipynb](../tree/main/notebooks/FITS_header_cleaner.ipynb) in the [notebooks](../tree/main/notebooks) folder of this repository. The [load_grid.py](https://github.com/ALFALFAsurvey/ALFALFA_Legacy/blob/main/scripts/load_grid.py) function applies the correction to grids downloaded from the NRAO Archive, but the function will check if the correction is applied, and will not be repeated when loading v2 grids hosted on Sciserver. 
+The version of the ALFALFA grids on Sciserver is updated from that available on the NRAO archive. Sciserver hosts the ALFALFA ``_v2.fits`` grid files (spectral, continuum and the associated weights files) which have had information including co-ordinates updates in the fits headers using the method described in the [FITS_header_cleaner.ipynb](https://github.com/ALFALFAsurvey/ALFALFA_Legacy/blob/main/notebooks/FITS_header_cleaner.ipynb) in the [notebooks](../tree/main/notebooks) folder of this repository. The [load_grid.py](https://github.com/ALFALFAsurvey/ALFALFA_Legacy/blob/main/scripts/load_grid.py) function applies the correction to grids downloaded from the NRAO Archive, but the function will check if the correction is applied, and will not be repeated when loading v2 grids hosted on Sciserver. 
