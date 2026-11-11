@@ -46,58 +46,58 @@ Additionally, there are a few grids that were not baselined or flatfielded. This
 ## Notes on missing grids
 
 Grids missing from SciServer
-| Grid    | Missing Tunings  | Martha Notes 
-| ------  | ---------------- | 
-| 0012+13 | a                |  Replaced with corrected version
-| 0020+11 | a                | Replaced with corrected version
-| 0100+03 | a                | Replaced with corrected version
-| 0108+03 | b                | Replaced with corrected version
-| 0108+19 | c                | Replaced with corrected version
-| 0140+35 | b                | Replaced with corrected version
-| 0756+31 | a                | Replaced with corrected version
-| 0924+23 | d                | not generated for unknown reason
-| 1052+13 | d                | horrible RFI (FAA on) so skycov poor; loads w errors
-| 1108+31 | a                | Replaced with corrected version
-| 1132+23 | d                | not generated for unknown reason
-| 1234+06 | b, c, d          |
-| 1508+27 | c, d             |
-| 1532+19 | a, b, c, d       |
-| 1532+21 | a, b, c, d       |
-| 1532+23 | a, b, c, d       |
-| 1532+35 | a, b, c, d       |
-| 1636+01 | a, b, c, d       |
-| 1636+07 | a, b             |
-| 1636+29 | a, b, c, d       |
-| 1644+31 | a, b, c, d       |
-| 2140+29 | a, b, c, d       |
-| 2140+31 | a, b, c, d       |
-| 2148+05 | a, b, c, d       |
-| 2148+29 | a, b, c, d       |
-| 2148+31 | a, b, c, d       |
-| 2148+35 | d                |
-| 2156+05 | a, b, c, d       |
-| 2156+13 | d                |
-| 2228+13 | a                |
-| 2348+05 | b                |
+| Grid    | Missing Tunings  | Martha Notes |
+| ------  | ---------------- | |
+| 0012+13 | a                |  Replaced with corrected version |
+| 0020+11 | a                | Replaced with corrected version |
+| 0100+03 | a                | Replaced with corrected version |
+| 0108+03 | b                | Replaced with corrected version |
+| 0108+19 | c                | Replaced with corrected version |
+| 0140+35 | b                | Replaced with corrected version |
+| 0756+31 | a                | Replaced with corrected version |
+| 0924+23 | d                | not generated for unknown reason |
+| 1052+13 | d                | horrible RFI (FAA on) so skycov poor; loads w errors |
+| 1108+31 | a                | Replaced with corrected version |
+| 1132+23 | d                | not generated for unknown reason |
+| 1234+06 | b, c, d          | |
+| 1508+27 | c, d             | |
+| 1532+19 | a, b, c, d       | |
+| 1532+21 | a, b, c, d       | | 
+| 1532+23 | a, b, c, d       | |
+| 1532+35 | a, b, c, d       | |
+| 1636+01 | a, b, c, d       | |
+| 1636+07 | a, b             | |
+| 1636+29 | a, b, c, d       | |
+| 1644+31 | a, b, c, d       | |
+| 2140+29 | a, b, c, d       | |
+| 2140+31 | a, b, c, d       | |
+| 2148+05 | a, b, c, d       | |
+| 2148+29 | a, b, c, d       | |
+| 2148+31 | a, b, c, d       | |
+| 2148+35 | d                | |
+| 2156+05 | a, b, c, d       | |
+| 2156+13 | d                | |
+| 2228+13 | a                | |
+| 2348+05 | b                | |
 
 
 
 Grids where generation failed:
-0236+11(all)  not generated; generation failed
-0236+13(all)  not generated; generation failed
-0236+13(all)  not generated; generation failed
-0244+11(all)  not generated; generation failed
-0244+13(all)  not generated; generation failed
-0924+23d      not generated for unknown reason
-1052+13d      horrible RFI (FAA on) so skycov poor; loads w errors
-1132+23d      not generated for unknown reason
+* 0236+11(all)  not generated; generation failed
+* 0236+13(all)  not generated; generation failed
+* 0236+13(all)  not generated; generation failed
+* 0244+11(all)  not generated; generation failed
+* 0244+13(all)  not generated; generation failed
+* 0924+23d      not generated for unknown reason
+* 1052+13d      horrible RFI (FAA on) so skycov poor; loads w errors
+* 1132+23d      not generated for unknown reason
 
 Survey edges without sufficient data to generate a grid
-0300+17(all)  no skycov
-0308+33(all)  no skycov
-0308+35(all)  no skycov
-0316+03(all)  no skycov
-0724+07(all)  no skycov
+* 0300+17(all)  no skycov
+* 0308+33(all)  no skycov
+* 0308+35(all)  no skycov
+* 0316+03(all)  no skycov
+* 0724+07(all)  no skycov
 
 
 ## Detailed grid header
