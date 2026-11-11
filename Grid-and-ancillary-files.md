@@ -26,9 +26,10 @@ The grids have two Stokes axes: these are the LL and RR polarizations. The two S
 
 ## Useful tools for grids
 Notebooks for working with the grids can be found in the [notebooks](../tree/docs/notebooks) folder of this repository. Briefly, these are:
-- [example_DECaLS_overlay.ipynb](../blob/docs/notebooks/example_DECaLS_overlay.ipynb): How to create a total intensity HI map and overlay on a DECaLS optical image
-- [GridFind.ipynb](../blob/main/notebooks/GridFind.ipynb): How to plot grids, and find which grid a sky position is located in
-- [PlotGridCatalogue.ipynb](../blob/docs/notebooks/PlotGridCatalogue.ipynb): Make plots of the ALFALFA 100 catalogue with ALFALFA grids overlaid
+- [example_DECaLS_overlay.ipynb](https://github.com/ALFALFAsurvey/ALFALFA_Legacy/blob/main/notebooks/example_DECaLS_overlay.ipynb): How to create a total intensity HI map and overlay on a DECaLS optical image
+- [GridFind.ipynb](https://github.com/ALFALFAsurvey/ALFALFA_Legacy/blob/main/notebooks/GridFind.ipynb): How to plot grids, and find which grid a sky position is located in
+- [PlotGridCatalogue.ipynb](https://github.com/ALFALFAsurvey/ALFALFA_Legacy/blob/main/notebooks/PlotGridCatalogue.ipynb): Make plots of the ALFALFA 100 catalogue with ALFALFA grids overlaid
+- [FITS_header_cleaner.ipynb](https://github.com/ALFALFAsurvey/ALFALFA_Legacy/blob/main/notebooks/FITS_header_cleaner.ipynb): Explains the corrections needed to the FITS headers (see "Detailed grid header" below).
 
 
 ## Notes on special grids
@@ -73,7 +74,7 @@ INSTRUME= 'ALFA    '           / Receiver instrument
 BUNIT   = 'mJY/BEAM'           / Units of flux  
 </pre>
 
-Header contains WCS information. However, note that the projection across the grids may not be fully consistent - there may be minor offsets.
+Header contains WCS information. However, note that the projection across the grids is not fully consistent. A correction to the WCS information can be applied on the fly with the [load_grid](https://github.com/ALFALFAsurvey/ALFALFA_Legacy/blob/main/scripts/load_grid.py) function, and we recommend using this function to read grid into Python. Note, however, that this correction is imperfect and minor deviations may still occur, but are usually less than a pixel.
 Also note that ALFALFA pixels were measured from the “center” of the pixel rather than the corners, which may result in 0.5 pixel offsets in some use cases.
 <pre>                            
 EPOCH   =               2000.0 / Epoch of RA DEC                                
