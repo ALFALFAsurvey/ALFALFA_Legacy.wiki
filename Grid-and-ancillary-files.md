@@ -47,7 +47,7 @@ Additionally, there are a few grids that were not baselined or flatfielded. This
 
 Grids missing from SciServer
 | Grid    | Missing Tunings  | Martha Notes |
-| ------  | ---------------- | |
+| ------  | ---------------- | ------ |
 | 0012+13 | a                |  Replaced with corrected version |
 | 0020+11 | a                | Replaced with corrected version |
 | 0100+03 | a                | Replaced with corrected version |
@@ -79,8 +79,6 @@ Grids missing from SciServer
 | 2156+13 | d                | |
 | 2228+13 | a                | |
 | 2348+05 | b                | |
-
-
 
 Grids where generation failed:
 * 0236+11(all)  not generated; generation failed
