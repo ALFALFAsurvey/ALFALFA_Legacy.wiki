@@ -1,6 +1,6 @@
 The ALFALFA grids (data cubes) are accessible via both the [NRAO archive](https://github.com/ALFALFAsurvey/ALFALFA_Legacy/wiki/ALFALFA-Grid-Access#alfalfa-grid-access-via-nrao-archive) and [SciServer](https://github.com/ALFALFAsurvey/ALFALFA_Legacy/wiki/ALFALFA-Grid-Access#alfalfa-grid-access-via-sciserver). Both access options are described in the sections below.
 
-There are two versions of ALFALFA grids available
+There are two versions of ALFALFA grids available:
 * The [NRAO archive](https://github.com/ALFALFAsurvey/ALFALFA_Legacy/wiki/ALFALFA-Grid-Access#alfalfa-grid-access-via-nrao-archive) hosts the ALFALFA grids in their original form. The headers in these FITS files use some out of date keywords and have offset world coordinate systems (WCS). Use the [load_grid](https://github.com/ALFALFAsurvey/ALFALFA_Legacy/blob/main/scripts/load_grid.py) function when reading grids in Python. This will automatically apply corrections to the header on the fly.
 * [SciServer](https://github.com/ALFALFAsurvey/ALFALFA_Legacy/wiki/ALFALFA-Grid-Access#alfalfa-grid-access-via-sciserver) hosts the ALFALFA _v2.fits grid files (spectral, continuum and the associated weights files) which have had information including co-ordinates updates in the fits headers using the method described in the [FITS_header_cleaner.ipynb](https://github.com/ALFALFAsurvey/ALFALFA_Legacy/blob/main/notebooks/FITS_header_cleaner.ipynb)
 
