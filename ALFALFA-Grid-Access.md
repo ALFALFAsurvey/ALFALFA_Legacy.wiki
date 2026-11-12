@@ -1,4 +1,4 @@
-The ALFALFA grids (data cubes) are accessible via both the [NRAO archive](https://github.com/ALFALFAsurvey/ALFALFA_Legacy/wiki/ALFALFA-Grid-Access#alfalfa-grid-access-via-nrao-archive) and SciServer. Both access options are described in the sections below.
+The ALFALFA grids (data cubes) are accessible via both the [NRAO archive](https://github.com/ALFALFAsurvey/ALFALFA_Legacy/wiki/ALFALFA-Grid-Access#alfalfa-grid-access-via-nrao-archive) and [SciServer](https://github.com/ALFALFAsurvey/ALFALFA_Legacy/wiki/ALFALFA-Grid-Access#alfalfa-grid-access-via-sciserver). Both access options are described in the sections below.
 
 # ALFALFA Grid access via NRAO Archive
 The ALFALFA data are now available on the [NRAO archive](https://data.nrao.edu/portal/#/).
