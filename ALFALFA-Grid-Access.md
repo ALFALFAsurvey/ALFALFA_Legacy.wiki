@@ -55,7 +55,8 @@ The ALFALFA grids (and spectra and catalogs) are available to access and work wi
 Users will need a free [Sciserver](https://www.sciserver.org/) account, then can access the ALFALFA dataset by creating a Compute Container on SciServer with the ALFALFA data volume attached. A Compute container is an online area in which Jupyter Notebooks (or other code) can be run to interact locally with the data, and also provides file system access to download data cubes, spectra and catalogs. 
 
 There is example code to work with in the [notebooks](../tree/main/notebooks) folder of this repository.
-To clone the branch of this Notebook which has been specially set up for use on SciServer
+To clone the branch of this Notebook which has been specially set up for use on SciServer use 
+
 `git clone -b sciserver https://github.com/ALFALFAsurvey/ALFALFA_Legacy.git`
 
 The version of the ALFALFA grids on Sciserver is updated from that available on the NRAO archive. Sciserver hosts the ALFALFA ``_v2.fits`` grid files (spectral, continuum and the associated weights files) which have had information including co-ordinates updates in the fits headers using the method described in the [FITS_header_cleaner.ipynb](https://github.com/ALFALFAsurvey/ALFALFA_Legacy/blob/main/notebooks/FITS_header_cleaner.ipynb) in the [notebooks](../tree/main/notebooks) folder of this repository. The [load_grid.py](https://github.com/ALFALFAsurvey/ALFALFA_Legacy/blob/main/scripts/load_grid.py) function applies the correction to grids downloaded from the NRAO Archive, but the function will check if the correction is applied, and will not be repeated when loading v2 grids hosted on Sciserver. 
